@@ -158,12 +158,16 @@ The two-notebook structure mirrors how practitioners move from ad-hoc simulation
 
 ---
 
-## Contact
+## Contact and feedback
+
+These materials are actively maintained. Bug reports and suggestions belong on the relevant repository's issue tracker. For anything about the organization itself - new topics, collaboration, general feedback - reach out via contact@ehcastroh.me
 
 <div align="center">
   <img src="images/thumbnails/ehcastroh_teach_banner_flower.png" alt="ehcastroh" width="90" style="border-radius: 50%;" />
 
-  <sub>ehcastroh</sub>
-
-  <a href="https://github.com/ehcastroh">GitHub</a> · <a href="https://www.linkedin.com/in/ehcastroh/">LinkedIn</a>
+  <a href="https://www.ehcastroh.me">ehcastroh.me</a> · <a href="https://www.linkedin.com/in/ehcastroh/">LinkedIn</a>
 </div>
+
+<br>
+
+<sub>Last updated: 2026-12-03</sub>
