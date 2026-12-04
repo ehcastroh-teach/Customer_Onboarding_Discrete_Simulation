@@ -151,10 +151,17 @@ mean_wait = statistics.mean(all_wait_times)
 
 This material was developed as a learning exercise combining:
 - SimPy's official examples and documentation
+- SimPy, which is MIT licensed
 - Classical queueing theory (Kleinrock, Law, Ross)
 - Real-world customer onboarding scenarios from service platforms
 
 The two-notebook structure mirrors how practitioners move from ad-hoc simulation to grounded analytical theory.
+
+---
+
+## License
+
+Code is licensed under MIT (see `LICENSE`). Lesson text, diagrams and images are licensed under CC BY 4.0 (see `LICENSE-CONTENT`). Third-party data and materials stay under their original terms, noted in Credits.
 
 ---
 
