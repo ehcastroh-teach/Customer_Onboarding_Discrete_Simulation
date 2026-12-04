@@ -2,6 +2,8 @@
 
 This repository teaches discrete event simulation (DES) using SimPy through a real-world scenario: modeling a multi-stage customer onboarding pipeline. Two notebooks and accompanying code walk you through building simulations, running independent replications to control variance, and sweeping parameter space to find optimal staffing allocations.
 
+Open `01_help_desk_simulation.ipynb` first, then `02_tenant_onboarding_simulation.ipynb`.
+
 ## Learning Objectives
 
 By the end of this material, you will be able to:
@@ -74,30 +76,26 @@ This notebook grounds simulation in analytical queueing theory. We model a custo
 
 ## How to Run
 
-Prerequisites: [Nix](https://nixos.org/download) with flakes enabled.
-
-This repo's Python environment is fully project-local - a `flake.nix` devShell provides Python and `uv`, and `uv` installs every dependency pinned in `pyproject.toml`/`uv.lock` into a `.venv` inside this directory. Nothing is installed system-wide, and nothing here needs to be added to `home.nix` or `configuration.nix`.
+Prerequisites: Python 3.12+ and [uv](https://docs.astral.sh/uv/). `uv` installs every dependency pinned in `pyproject.toml`/`uv.lock` into a `.venv` inside this directory. Nothing is installed system-wide.
 
 ```bash
 # Clone the repo
 git clone https://github.com/ehcastroh-teach/Customer_Onboarding_Discrete_Simulation.git
 cd Customer_Onboarding_Discrete_Simulation
 
-# Enter the project's dev shell - this also runs `uv sync` automatically
-# the first time, creating .venv with every pinned dependency installed
-nix develop
+# Create .venv with every pinned dependency installed
+uv sync
 
 # Register the project venv as a Jupyter kernel (one-time)
 uv run python -m ipykernel install --user --name customer-onboarding-discrete-simulation
 
-# Launch Jupyter and open notebooks in order
-uv run jupyter notebook
-
-# Open 01_help_desk_simulation.ipynb or 02_tenant_onboarding_simulation.ipynb
-# Run cells top-to-bottom (clean kernel restart between notebooks)
+# Launch Jupyter
+uv run jupyter lab
 ```
 
-If you don't use Nix, any Python 3.12+ environment with `uv` installed works the same way: run `uv sync` in place of `nix develop` and use the `uv run ...` commands above unchanged.
+Open `01_help_desk_simulation.ipynb` first, then `02_tenant_onboarding_simulation.ipynb`. Run cells top-to-bottom (clean kernel restart between notebooks).
+
+**Optional - Nix:** If you use Nix with flakes enabled, a `flake.nix` devShell provides Python and `uv`. Run `nix develop` in place of the `uv sync` step above (it runs `uv sync` automatically the first time), then use the same `uv run ...` commands. Nothing here needs to be added to `home.nix` or `configuration.nix`.
 
 ### Dependencies:
 
